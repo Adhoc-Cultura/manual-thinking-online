@@ -4,7 +4,7 @@
 
 `index.html` és una aplicació d'una sola pàgina, sense dependències de compilació. Només carrega dues coses de fora:
 
-- Tipografies Archivo i Kalam (Google Fonts).
+- Tipografies Anton, Montserrat i Kalam (Google Fonts).
 - `qrcodejs` 1.0.0 (cdnjs) per generar el QR de la vista Sala.
 
 Tot l'accés a serveis passa per `window.claude.use(nom)`. Si una capacitat no hi és, la funció corresponent s'amaga i l'eina continua funcionant amb el que té.
@@ -24,7 +24,8 @@ Totes les col·leccions, excepte `sessions`, porten el camp `sid` amb el codi de
 | Camp | Descripció |
 | --- | --- |
 | `title`, `repte` | Títol i repte de partida |
-| `route` | `dt` (Design Thinking) o `cd` (Culture Design) |
+| `route` | `cd` (Culture Design). Les sessions antigues poden tenir `dt` (Design Thinking) |
+| `facilitator` | Identificador de la persona que facilita. `null` si s'ha cedit. Si no hi és, compta `createdBy` |
 | `mode` | `directe` o `documentacio` |
 | `maps` | Llista d'identificadors de mapa en ordre |
 | `current` | Mapa projectat a la sala |
